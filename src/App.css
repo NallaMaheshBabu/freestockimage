@@ -1,0 +1,457 @@
+
+
+body{
+  background-color:#e0e0e0;
+  
+}
+.nav {
+    top: 0;
+    left: 0;
+    right: 0;
+    background-color:rgb(37, 124, 161);
+    
+    gap: 30px;
+    display: flex;
+    align-items: center;
+    width:100%;
+    position: fixed;
+    margin: 0 auto;
+    
+
+
+
+    }
+  
+
+
+.nav-link
+
+{
+    text-decoration: none;
+    color:white;
+    font-size: 20px;
+    padding: 20px;
+  
+    
+
+
+}
+.nav-link:hover {
+  background-color: red;
+  
+
+}
+
+
+
+
+
+
+.container {
+display:flex;
+
+ 
+    
+   
+    gap: 16px;
+    padding: 16x;
+  }
+  .card {
+    border: 1px solid white;
+    width: 300px;
+    
+    
+  }
+ .image {
+    width: 200px;
+    height: 200px;
+    
+    
+
+ }
+ .move{
+    margin-left: 900px;
+ }
+
+ .register{
+    margin-top: 400px;
+ }
+ 
+
+ .searchInput {
+    width: 100%;
+    max-width: 800px;
+    
+  
+    
+  height: 40px;
+    
+    
+    display: flex;
+    border:none;
+    border-radius: 10px;
+    align-items: center;
+    outline: none;
+  
+  
+    background-color: white;
+    border: 1px solid #eaeaea;
+  
+  }
+  .input {
+background-color: transparent;
+border: none;
+height: auto;
+font-size: 1.25rem;
+width: 100%;
+
+
+
+  }
+
+input{
+  max-width: 900px;
+}
+  
+  input:focus {
+    border-color: white;
+    outline:none;
+
+  }
+  
+  .card-container {
+    column-count: 3;
+    column-gap: 10px;
+    padding: 0px;
+  
+
+  
+  
+  
+}
+
+.img-item {
+  
+  width: 100%;
+ break-inside: avoid;
+  height: auto;
+  display: block;
+  border-radius: 8PX;
+}
+
+.own{
+  position: fixed;
+  width: 100vw;
+  top:0;
+  left:0;
+  z-index: 999;
+  background-color: white;
+  height: 100vh;
+  
+  
+}
+
+  
+
+
+  .upload{
+    
+    top: 70px;
+    left: 1000px;
+    position: fixed;
+
+    
+     }
+
+
+  .free{
+    margin-top: 65px;
+    margin-bottom: 2px;
+    position: fixed;
+    font-size: 25px;
+    font-style:oblique ;
+    color: #007bff;
+   }
+.display{
+  margin-top: 100px;
+  color: red;
+  display: fixed;
+}
+.post-wrapper{
+
+  margin-bottom: 10px;
+  
+  border-radius: 8px;
+  overflow: hidden;
+
+  background-color:#ffffff;
+  border: 2px solid #ffffff;
+  
+
+}
+
+.post-wrapper:hover {
+  background-color: #f0f0f0f1;
+}
+.dis{
+  
+  padding-top: 100px;
+  max-width: 100%;
+    
+  
+}
+
+
+
+
+/* Hide button by default */
+.download {
+  
+  background-color: #007bff;
+  color: white;
+  bottom: 2px;
+  margin-left: 350px;
+  padding: 6px 12px;
+  border-radius: 4px;
+  text-decoration: none;
+  font-size: 14px;
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 0.3s ease;
+
+}
+
+/* Show button on hover */
+.post-wrapper:hover .download {
+  opacity: 1;
+  pointer-events: auto;
+}
+.center{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 30%;
+
+}
+
+.logindisplay{ 
+  
+ 
+border-radius: 30px;
+padding: 30px;
+Width: 100%;
+ 
+ 
+ background-color:#ffffff;
+ border: 2px solid black ;
+ 
+
+}
+
+.uploaddisplay{
+  border: 2px solid black;
+  padding: 30px;
+  background-color:#FFFFFF;
+  border-radius: 30px;
+
+}
+.gg{
+  position: fixed;
+  padding-top: 150px;
+  
+
+
+}
+button{
+  color: blue;
+}
+
+
+
+.download-btn {
+  background-color: #4caf50;
+  color: white;
+  border: none;
+  padding: 6px 12px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 14px;
+  
+}
+
+.close{
+  padding-top: 500px;
+  
+}
+.oo{
+  position: absolute;
+  width: 100vw;
+  top:0;
+  left:0;
+  z-index: 999;
+  background-color: white;
+  height: auto;
+  
+}
+.style{
+  position: relative;
+  width: 100%;
+}
+.profile{
+  width: 40px;
+  height: 40px;
+  border-radius: 50%; /* makes it circular */
+  object-fit: cover;
+  margin-left: 30px; /* optional: blue border */
+  box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+}
+.inline{
+  display: inline;
+  gap: 2px;
+}
+.design{
+  object-fit: cover;
+  width:120px;
+  height: 120px;
+  border-radius: 50%;
+  margin-top: 90px;
+
+}
+.user{
+   margin-top: 90px;
+   font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+
+}
+
+@media screen and (min-width: 507px) {
+  .logindisplay{
+    width: 100%;
+  }
+}
+
+
+/* ✅ Responsive design for screens 768px and below */
+@media screen and (min-width: 768px) {
+  .nav {
+     top: 0;
+    left: 0;
+    right: 0;
+    background-color:rgb(37, 124, 161);
+    
+    gap: 50px;
+    display: flex;
+    align-items: center;
+  
+    width:100%;
+    position: fixed;
+    margin: 0 auto;
+  
+
+
+
+    }
+}
+
+.hamburger{
+  display: none;
+}
+.mobile{
+  display: none;
+}
+.desktop{
+  display: flex;
+    align-items: center;
+    width:100%;
+  
+}
+.mobile-only{
+  display: none;
+}
+
+  
+
+@media screen and (max-width: 768px) {
+
+.menu-container {
+  position: relative;
+}
+
+.hamburger {
+  width: 30px;
+  height: 20px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  cursor: pointer;
+  z-index: 2;
+}
+
+.hamburger span {
+  height: 2px;
+  background-color: #333;
+  border-radius: 2px;
+  transition: 0.4s;
+}
+
+/* Animation when open */
+.hamburger.open span:nth-child(1) {
+  transform: rotate(45deg) translate(5px, 5px);
+}
+
+.hamburger.open span:nth-child(2) {
+  opacity: 0;
+}
+
+.hamburger.open span:nth-child(3) {
+  transform: rotate(-45deg) translate(5px, -5px);
+}
+.desktop{
+  display: none;
+}
+.mobile-only{
+  display: flex;
+  
+}
+
+.card-container {
+    column-count: 2;
+    column-gap: 10px;
+    padding: 0px;
+  
+  
+  
+}
+
+
+
+.mobile {
+  margin-top: 57px;
+  position: fixed;
+ width: 55%;
+  height: 90vh;
+  margin-left: 0px;
+
+  
+  
+  background-color:#FFFFFF;
+  
+
+  color: black;
+  
+  font-size: small;
+  display: flex;
+  flex-direction: column;
+   gap: 2px;
+   
+   border: 2px solid black;
+  
+}
+.nav-link{
+  color: black;
+  font-size: medium;
+}
+
+
+
+
+}
